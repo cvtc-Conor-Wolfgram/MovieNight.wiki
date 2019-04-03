@@ -1,22 +1,31 @@
 Welcome to the MovieNight wiki!
-User Table
-## First Name
-`<ul>`Last Name
-Username
-Password
-Email
-Userid`</ul>`
+## User Table
+<ul>
+<li>First Name</li>
+<li>Last Name</li>
+<li>Username</li>
+<li>Password</li>
+<li>Email</li>
+<li>Userid</li>
+</ul>
 
 ## Group
-<ul>Group Name
-Members(userid)</ul>
+<ul>
+<li>Group Name</li>
+<li>Members(userid)</li>
+</ul>
 
 ## Event
-<ul>Location
-Movie
-Time</ul>
+<ul>
+<li>Location</li>
+<li>Movie</li>
+<li>Time</li>
+</ul>
 
 ## Movie
-<ul>Movie
+<ul>
+<li>Movie</li>
+<li></li>
+<li></li>
 </ul>
 
